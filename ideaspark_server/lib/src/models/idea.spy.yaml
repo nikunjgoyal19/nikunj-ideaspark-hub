@@ -1,0 +1,17 @@
+class: Idea
+table: ideas
+fields:
+  title: String
+  summary: String
+  category: String
+  status: String
+  tags: List<String>
+  authorName: String
+  votes: int, default=0
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  idea_status_idx:
+    fields: status
+  idea_category_idx:
+    fields: category

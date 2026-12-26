@@ -1,0 +1,13 @@
+idea:
+  - list:
+  - getById:
+  - create:
+  - update:
+  - setStatus:
+  - upvote:
+  - delete:
+  - random:
+  - seedSamples:
+  - stats:
+greeting:
+  - hello:

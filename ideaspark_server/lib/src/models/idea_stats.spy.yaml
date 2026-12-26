@@ -1,0 +1,10 @@
+class: IdeaStats
+fields:
+  totalIdeas: int
+  totalVotes: int
+  shortlistedCount: int
+  buildingCount: int
+  shippedCount: int
+  categoryCounts: Map<String, int>
+  statusCounts: Map<String, int>
+  topIdeas: List<Idea>

@@ -1,0 +1,4 @@
+exception: IdeaException
+fields:
+  message: String
+  field: String?
